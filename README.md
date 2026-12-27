@@ -28,7 +28,7 @@ I wanted one place to grab my mods, see what’s on my PC and get back to diggin
 
 - Back up your saves before changing mods. Match your friends’ mods for multiplayer.
 - Pick Steam or the launcher for Pipes & Bridge Decks. Use one copy. Version 2.0 is in **Attachments** at the Forward Station. These pieces do not simulate water flow.
-- Pipes & Bridge Decks works without a loader. For automatic pipe alignment, go to **Settings → Enable Extended Luau**. This setting applies to all scripts. Only enable it for scripts and hosts you trust.
+- Installing or updating **Pipes & Bridge Decks** through the launcher turns on **Extended Luau** for pipe alignment. The install screen tells you if the loader is needed too. Extended Luau applies to every mod script, so stick to mods and hosts you trust. You can turn it off in **Settings**.
 - Attachment Limit Increaser needs [Dirt Town Mod Loader](https://github.com/veilednet/DirtTownModLoader/releases). The launcher offers 4.1.5 on the tested Steam build 27535554. The separate ZIP needs a compatible loader installed first. Removing a mod keeps the shared loader in place.
 - **Installed** scans the selected profile, game mods folder and locally downloaded Workshop content. It shows local copies, including other creators’ mods. Steam handles subscriptions. The launcher leaves Workshop files and author copies alone.
 - **Backups** opens the backup folders. To undo a removal, close the game and move the saved copy into the original mods folder under its original name. Keep just one copy.
