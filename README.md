@@ -6,15 +6,16 @@ I wanted one place to grab my mods, see what’s on my PC and get back to diggin
 
 ![Mod library](art/launcher.png)
 
-- Close Dirt Town and open **DirtTownModLauncher.exe**. Install the three mods from the library. If you see **Switch to launcher** for the old attachment patch, use that.
+- Close Dirt Town and open **DirtTownModLauncher.exe**. Pick the mods you want from the library. If you see **Switch to launcher** for the old attachment patch, use that.
 - **Pipes & Bridge Decks 3.0.1** includes the new round sections, recessed lift points and a native plug-in. The pipes cost $50 to $500 under Materials. Decks stay in Attachments.
 - **Attachment Limit Increaser 1.0.0** raises the parked limit to 100. Leaving a lot of attachments out can tank your FPS.
 - **Dynamite 100 1.0.0** raises belt capacity from 3 to 100.
+- **[DP6 Dewatering Pump 0.1.0](https://github.com/M0T0FAM93/dirttown-dewatering-pump)** is single player only. Install one pump per site, switch from chains with Tab and use F at the gauges. Return the pump and uninstall it before joining multiplayer.
 
 ## Before joining
 
 - Use Steam build 27535554. Install the same versions on both PCs and remove any duplicate Workshop copy of this pipe pack.
-- The launcher offers the shared loader 4.1.5. Installing the pipes turns on Extended Luau for all scripts. Only play with trusted mods and hosts.
+- The launcher offers the shared loader 4.1.5. Installing the pipes or pump turns on Extended Luau for all scripts. Only play with trusted mods and hosts.
 - **Flow is a multiplayer test.** Use a fresh site with up to five 1.8 × 3 m concrete sections and no stock pipes. The buried crossing passed a host reload. A second player's view still needs testing.
 
 ## Bridge decks
@@ -49,3 +50,5 @@ Thanks to [veilednet](https://github.com/veilednet/DirtTownModLoader) for Dirt T
 - [Pipes & Bridge Decks](https://github.com/M0T0FAM93/dirttown-pipes-bridge-decks/releases/latest)
 - [Attachment Limit Increaser](https://github.com/M0T0FAM93/dirttown-attachment-limit/releases/latest)
 - [Dynamite 100](https://github.com/M0T0FAM93/dirttown-dynamite-100/releases/latest)
+
+- [DP6 Dewatering Pump](https://github.com/M0T0FAM93/dirttown-dewatering-pump/releases/latest)
