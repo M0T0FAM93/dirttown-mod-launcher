@@ -11,6 +11,7 @@ I wanted one place to grab my mods, see what’s on my PC and get back to diggin
 - [**Beams, Slabs & Ramp**](https://steamcommunity.com/sharedfiles/filedetails/?id=3864476362) — Four beams from 6 to 12 m, three slabs and a 4 × 4 m ramp.
 - [**Pipes & Bridge Decks**](https://steamcommunity.com/sharedfiles/filedetails/?id=3864476681) — 16 pipe sections from 0.9 to 3.6 m in diameter, plus 16 decks. Pick dirt or gravel for each size below.
 - [**Attachment Limit Increaser**](https://github.com/M0T0FAM93/dirttown-attachment-limit/releases/latest) — Changes `parked_each` from 2 to 100. **Leaving a ton of attachments on site can tank your FPS.** Send the extras back before removing it.
+- [**Larger Water Pipes**](https://github.com/M0T0FAM93/dirttown-larger-water-pipes/releases/latest) — Makes the two creek pipes in Materials 1.8 m and 3 m across. This affects existing saves too. The concrete attachments are separate.
 
 | Deck width | Lengths |
 | --- | --- |
@@ -29,8 +30,8 @@ I wanted one place to grab my mods, see what’s on my PC and get back to diggin
 
 - Back up your saves before changing mods. Match your friends’ mods for multiplayer.
 - Use Steam or the launcher for each concrete pack. Avoid installing the same pack twice. Look in the Forward Station under Attachments.
-- The two concrete packs work without a loader. The optional pipe alignment script needs Extended Luau. Only enable it for scripts and hosts you trust.
-- The attachment mod needs [Dirt Town Mod Loader](https://github.com/veilednet/DirtTownModLoader/releases). The launcher offers 4.1.5 on the tested Steam build 27535554. The separate ZIP needs a compatible loader installed first. Removing a mod keeps the shared loader in place.
+- The two concrete packs work without a loader. For automatic pipe alignment, go to **Settings → Enable Extended Luau**. This setting applies to all scripts. Larger Water Pipes works with it turned off. Only enable it for scripts and hosts you trust.
+- Attachment Limit Increaser and Larger Water Pipes need [Dirt Town Mod Loader](https://github.com/veilednet/DirtTownModLoader/releases). The launcher offers 4.1.5 on the tested Steam build 27535554. The separate ZIP needs a compatible loader installed first. Removing a mod keeps the shared loader in place.
 - **Installed** scans the selected profile, game mods folder and locally downloaded Workshop content. It shows local copies, including other creators’ mods. Steam handles subscriptions. The launcher leaves Workshop files and author copies alone.
 - **Backups** opens the backup folders. To undo a removal, close the game and move the saved copy into the original mods folder under its original name. Keep just one copy.
 - The launcher checks for new versions when it opens and asks before restarting. **Updates** checks my GitHub catalog for launcher-managed mods. You choose when to install. **Settings → Show beta mods** adds unfinished versions when I post them. They can break saves.
@@ -43,3 +44,4 @@ Thanks to [Dandily for Dans Concretes](https://steamcommunity.com/sharedfiles/fi
 - [Beams, Slabs & Ramp](https://github.com/M0T0FAM93/dirttown-beams-slabs-ramp/releases/latest)
 - [Pipes & Bridge Decks](https://github.com/M0T0FAM93/dirttown-pipes-bridge-decks/releases/latest)
 - [Attachment Limit Increaser](https://github.com/M0T0FAM93/dirttown-attachment-limit/releases/latest)
+- [Larger Water Pipes](https://github.com/M0T0FAM93/dirttown-larger-water-pipes/releases/latest)

@@ -37,5 +37,18 @@
     "warning": "Leaving lots of attachments on site can tank your FPS. Send back extras before removing this patch.",
     "sha256": "96b94d2d4f4229278d475bc90178da3cfe7e1560fb84879a238bbc39801ed449",
     "repository": "dirttown-attachment-limit"
+  },
+  {
+    "id": "rcw_water",
+    "title": "Larger Water Pipes",
+    "description": "Upsizes the two creek pipes in Materials to 1.8 m and 3 m. Keeps their original lengths.",
+    "info": "Mod Loader   /   All maps",
+    "kind": "loader",
+    "version": "1.0.0",
+    "beta": false,
+    "workshop": "",
+    "warning": "Changes stock pipe sizes on all maps, including existing saves. Use matching mods in multiplayer.",
+    "repository": "dirttown-larger-water-pipes",
+    "sha256": "ef3fafa9eb26334a5944976f6d68dab4be685f423556aaea68bf3c0e6b4814b1"
   }
 ]
