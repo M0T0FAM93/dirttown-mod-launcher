@@ -1,21 +1,8 @@
 [
   {
-    "id": "rp_precast",
-    "title": "Beams, Slabs & Ramp",
-    "description": "Build a bridge one piece at a time. Set your beams, lay the slabs and tie in the approach.",
-    "info": "8 pieces   /   6 to 12 m beams",
-    "kind": "native",
-    "version": "2.0.0",
-    "beta": false,
-    "workshop": "3864476362",
-    "warning": "",
-    "sha256": "bc37c65476c868f5664445b3eb736e4111ec81a1c5571324862f2be57ae21233",
-    "repository": "dirttown-beams-slabs-ramp"
-  },
-  {
     "id": "rp_crossings",
     "title": "Pipes & Bridge Decks",
-    "description": "Pick your pipe diameter and span the creek with a dirt or gravel deck.",
+    "description": "16 round concrete pipes and 16 dirt or gravel decks. This version is in Attachments and doesn’t carry water.",
     "info": "32 pieces   /   8 deck sizes",
     "kind": "native",
     "version": "2.0.0",
@@ -37,18 +24,5 @@
     "warning": "Leaving lots of attachments on site can tank your FPS. Send back extras before removing this patch.",
     "sha256": "96b94d2d4f4229278d475bc90178da3cfe7e1560fb84879a238bbc39801ed449",
     "repository": "dirttown-attachment-limit"
-  },
-  {
-    "id": "rcw_water",
-    "title": "Larger Water Pipes",
-    "description": "Upsizes the two creek pipes in Materials to 1.8 m and 3 m. Keeps their original lengths.",
-    "info": "Mod Loader   /   All maps",
-    "kind": "loader",
-    "version": "1.0.0",
-    "beta": false,
-    "workshop": "",
-    "warning": "Changes stock pipe sizes on all maps, including existing saves. Use matching mods in multiplayer.",
-    "repository": "dirttown-larger-water-pipes",
-    "sha256": "ef3fafa9eb26334a5944976f6d68dab4be685f423556aaea68bf3c0e6b4814b1"
   }
 ]
