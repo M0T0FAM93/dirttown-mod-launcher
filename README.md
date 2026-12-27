@@ -6,6 +6,15 @@ I wanted one place to grab my mods, see what’s on my PC and get back to diggin
 
 ![Mod library](art/launcher.png)
 
+## High Country XL
+
+- Get launcher **1.7.0** or newer. In **Settings**, turn on **Show beta mods and maps** and save.
+- Install **[Last Chance High Country XL](https://github.com/M0T0FAM93/dirttown-high-country-xl)** on both PCs. Match the version and any other mods.
+- Start Dirt Town. Under **Your Sites**, host a fresh XL game and have your friend join through Steam.
+- The map works on its own. Grab the red pickup and run it to the scales for $1,000.
+
+## Mods
+
 - Close Dirt Town and open **DirtTownModLauncher.exe**. Pick the mods you want from the library. If you see **Switch to launcher** for the old attachment patch, use that.
 - **Pipes & Bridge Decks 3.0.1** includes the new round sections, recessed lift points and a native plug-in. The pipes cost $50 to $500 under Materials. Decks stay in Attachments.
 - **Attachment Limit Increaser 1.0.0** raises the parked limit to 100. Leaving a lot of attachments out can tank your FPS.
@@ -16,8 +25,8 @@ I wanted one place to grab my mods, see what’s on my PC and get back to diggin
 
 **DP6 0.2.0 is a multiplayer test.** The host moved water on Steam. I still need a second PC to confirm guest controls and water levels.
 
-1. Both players close Dirt Town and open [Dirt Town Mod Launcher 1.6.0](https://github.com/M0T0FAM93/dirttown-mod-launcher/releases/download/v1.6.0/DirtTownModLauncher.exe).
-2. Under **Settings**, check **Show beta mods** and save. Install or update **DP6 Dewatering Pump**. Check that both PCs show **0.2.0** before joining. Match your other mods too.
+1. Both players close Dirt Town and open [Dirt Town Mod Launcher 1.7.0 or newer](https://github.com/M0T0FAM93/dirttown-mod-launcher/releases/latest/download/DirtTownModLauncher.exe).
+2. Under **Settings**, check **Show beta mods and maps** and save. Install or update **DP6 Dewatering Pump**. Check that both PCs show **0.2.0** before joining. Match your other mods too.
 3. Host a test site with one DP6. Use **2** then **Tab** for Pipe. **E** grabs or drops an end. Put the gold strainer underwater. Point the blue outlet where you want the water to go.
 4. Press **F** by the gauges. Check the water level on both PCs. **R** stows a line. Hoses reset on reload.
 
