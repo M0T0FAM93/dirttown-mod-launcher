@@ -6,10 +6,18 @@ I wanted one place to grab my mods, see what’s on my PC and get back to diggin
 
 ![Mod library](art/launcher.png)
 
-## What’s in here
+- Close Dirt Town and open **DirtTownModLauncher.exe**. Install the three mods from the library. If you see **Switch to launcher** for the old attachment patch, use that.
+- **Pipes & Bridge Decks 3.0.0** includes the new round sections, recessed lift points and a native plug-in. The pipes show up in Materials. Decks stay in Attachments.
+- **Attachment Limit Increaser 1.0.0** raises the parked limit to 100. Leaving a lot of attachments out can tank your FPS.
+- **Dynamite 100 1.0.0** raises belt capacity from 3 to 100.
 
-- [**Pipes & Bridge Decks**](https://steamcommunity.com/sharedfiles/filedetails/?id=3864476681) — 16 pipe sections from 0.9 to 3.6 m in diameter, plus 16 decks. Pick dirt or gravel for each size below.
-- [**Attachment Limit Increaser**](https://github.com/M0T0FAM93/dirttown-attachment-limit/releases/latest) — Changes `parked_each` from 2 to 100. **Leaving a ton of attachments on site can tank your FPS.** Send the extras back before removing it.
+## Before joining
+
+- Use Steam build 27535554. Install the same versions on both PCs and remove any duplicate Workshop copy of this pipe pack.
+- The launcher offers the shared loader 4.1.5. Installing the pipes turns on Extended Luau for all scripts. Only play with trusted mods and hosts.
+- **Flow is a multiplayer test.** Use a fresh site with up to five 1.8 × 3 m concrete sections and no stock pipes. The buried crossing passed a host reload. A second player's view still needs testing.
+
+## Bridge decks
 
 | Deck width | Lengths |
 | --- | --- |
@@ -27,7 +35,6 @@ I wanted one place to grab my mods, see what’s on my PC and get back to diggin
 ## A few things to know
 
 - Back up your saves before changing mods. Match your friends’ mods for multiplayer.
-- Pick Steam or the launcher for Pipes & Bridge Decks. Use one copy. Version 2.0 is in **Attachments** at the Forward Station. These pieces do not simulate water flow.
 - Installing or updating **Pipes & Bridge Decks** through the launcher turns on **Extended Luau** for pipe alignment. The install screen tells you if the loader is needed too. Extended Luau applies to every mod script, so stick to mods and hosts you trust. You can turn it off in **Settings**.
 - Attachment Limit Increaser needs [Dirt Town Mod Loader](https://github.com/veilednet/DirtTownModLoader/releases). The launcher offers 4.1.5 on the tested Steam build 27535554. The separate ZIP needs a compatible loader installed first. Removing a mod keeps the shared loader in place.
 - **Installed** scans the selected profile, game mods folder and locally downloaded Workshop content. It shows local copies, including other creators’ mods. Steam handles subscriptions. The launcher leaves Workshop files and author copies alone.
@@ -41,3 +48,4 @@ Thanks to [veilednet](https://github.com/veilednet/DirtTownModLoader) for Dirt T
 
 - [Pipes & Bridge Decks](https://github.com/M0T0FAM93/dirttown-pipes-bridge-decks/releases/latest)
 - [Attachment Limit Increaser](https://github.com/M0T0FAM93/dirttown-attachment-limit/releases/latest)
+- [Dynamite 100](https://github.com/M0T0FAM93/dirttown-dynamite-100/releases/latest)
