@@ -12,6 +12,19 @@ I wanted one place to grab my mods, see what’s on my PC and get back to diggin
 - **Dynamite 100 1.0.0** raises belt capacity from 3 to 100.
 - **[DP6 Dewatering Pump 0.1.0](https://github.com/M0T0FAM93/dirttown-dewatering-pump)** is single player only. Install one pump per site, switch from chains with Tab and use F at the gauges. Return the pump and uninstall it before joining multiplayer.
 
+## Multiplayer beta
+
+**DP6 0.2.0 is a multiplayer test.** The host moved water on Steam. I still need a second PC to confirm guest controls and water levels.
+
+1. Both players close Dirt Town and open [Dirt Town Mod Launcher 1.6.0](https://github.com/M0T0FAM93/dirttown-mod-launcher/releases/download/v1.6.0/DirtTownModLauncher.exe).
+2. Under **Settings**, check **Show beta mods** and save. Install or update **DP6 Dewatering Pump**. Check that both PCs show **0.2.0** before joining. Match your other mods too.
+3. Host a test site with one DP6. Use **2** then **Tab** for Pipe. **E** grabs or drops an end. Put the gold strainer underwater. Point the blue outlet where you want the water to go.
+4. Press **F** by the gauges. Check the water level on both PCs. **R** stows a line. Hoses reset on reload.
+
+The host moves the water. The beta reads Steam connection numbers from the current Dirt Town run log and uses Steam to exchange pump controls and hose positions. Use trusted mods and hosts. Requires Steam build 27535554, Mod Loader 4.1.5 and Extended Luau, which applies to all scripts.
+
+To go back, turn off beta mods, save and select **Use stable**. Single-player 0.1.0 is still available.
+
 ## Before joining
 
 - Use Steam build 27535554. Install the same versions on both PCs and remove any duplicate Workshop copy of this pipe pack.
