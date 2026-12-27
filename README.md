@@ -7,7 +7,7 @@ I wanted one place to grab my mods, see what’s on my PC and get back to diggin
 ![Mod library](art/launcher.png)
 
 - Close Dirt Town and open **DirtTownModLauncher.exe**. Install the three mods from the library. If you see **Switch to launcher** for the old attachment patch, use that.
-- **Pipes & Bridge Decks 3.0.0** includes the new round sections, recessed lift points and a native plug-in. The pipes show up in Materials. Decks stay in Attachments.
+- **Pipes & Bridge Decks 3.0.1** includes the new round sections, recessed lift points and a native plug-in. The pipes cost $50 to $500 under Materials. Decks stay in Attachments.
 - **Attachment Limit Increaser 1.0.0** raises the parked limit to 100. Leaving a lot of attachments out can tank your FPS.
 - **Dynamite 100 1.0.0** raises belt capacity from 3 to 100.
 
