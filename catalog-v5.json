@@ -1,0 +1,83 @@
+[
+  {
+    "id": "high_country_xl",
+    "title": "Last Chance High Country XL",
+    "description": "Cut your own roads, drain two flooded pits and work five old mines. Take the red pickup to the scales for $1,000.",
+    "kind": "site",
+    "extendedLuau": false,
+    "version": "0.1.0",
+    "beta": true,
+    "workshop": "",
+    "warning": "Multiplayer beta. Install the same version on both PCs. The host should start a fresh XL site. The custom pump and culverts are untested on this map’s half-metre grid.",
+    "sha256": "5dcbd50ddb0a6fd16275582aaf3d74bcc1fed7e1abc80489ce5ceabfbf4185b4",
+    "repository": "dirttown-high-country-xl"
+  },
+  {
+    "id": "rp_crossings",
+    "title": "Pipes & Bridge Decks",
+    "description": "16 concrete pipes in Materials, $50–$500 each. Flow included. 16 bridge decks in Attachments.",
+    "info": "Multiplayer test   /   32 pieces",
+    "kind": "native",
+    "extendedLuau": true,
+    "version": "3.0.1",
+    "beta": false,
+    "workshop": "3864476681",
+    "warning": "Use a fresh site without stock pipes. Flow and burial are being tested on up to five 1.8 × 3 m sections. Host reload passed. Guest sync is unverified. Use one copy only. Remove the older Workshop pack if installed.",
+    "sha256": "466997d15330a3b9580d7a8cc585ca338e1a6e9f42d11a45f7392655b7370aa6",
+    "repository": "dirttown-pipes-bridge-decks"
+  },
+  {
+    "id": "parked_100",
+    "title": "Attachment Limit Increaser",
+    "description": "Keep more tools on site. Changes the parked_each setting from 2 to 100.",
+    "info": "Mod Loader   /   Windows x64",
+    "kind": "loader",
+    "version": "1.0.0",
+    "beta": false,
+    "workshop": "",
+    "warning": "Leaving lots of attachments on site can tank your FPS. Send back extras before removing this patch.",
+    "sha256": "96b94d2d4f4229278d475bc90178da3cfe7e1560fb84879a238bbc39801ed449",
+    "repository": "dirttown-attachment-limit"
+  },
+  {
+    "id": "dynamite_100",
+    "title": "Dynamite 100",
+    "description": "Carry up to 100 sticks instead of 3. Only changes how many your belt holds.",
+    "info": "Belt capacity   /   3 to 100",
+    "kind": "loader",
+    "version": "1.0.0",
+    "beta": false,
+    "workshop": "",
+    "warning": "Use the same version as your host.",
+    "repository": "dirttown-dynamite-100",
+    "sha256": "846881a13982fcc28bce21e6a56a634d53689ce55d5b94310d9d452f68ec77b9"
+  },
+  {
+    "id": "dp_pump",
+    "title": "DP6 Dewatering Pump",
+    "description": "Tow it in, lay both hoses and drain a wet pit. Press 2 then Tab for Pipe.",
+    "info": "Single player   /   One pump per site",
+    "kind": "native",
+    "extendedLuau": true,
+    "version": "0.1.0",
+    "beta": false,
+    "workshop": "",
+    "repository": "dirttown-dewatering-pump",
+    "warning": "Single player only. Use one DP6 per site. Hoses reset when you reload. Stow them before towing. Remove the pump before joining multiplayer.",
+    "sha256": "8bf6d65a9d3011d4abee6dd3b02f9115d1339e41b95923c18b81e5b5c2ec60b7"
+  },
+  {
+    "id": "dp_pump",
+    "title": "DP6 Dewatering Pump",
+    "description": "Both players need this beta. Press 2 then Tab for Pipe. F at the gauges starts or stops the pump.",
+    "info": "Multiplayer test   /   One pump per site",
+    "kind": "native",
+    "extendedLuau": true,
+    "version": "0.2.0",
+    "beta": true,
+    "workshop": "",
+    "repository": "dirttown-dewatering-pump",
+    "warning": "Use 0.2.0 on both PCs. One trailer per site. Stow hoses before towing. Hoses reset on reload. The host pumped water in a Steam session. A second PC still needs to verify controls and water sync. The plug-in reads connection numbers from the current Dirt Town run log and uses a separate Steam channel for pump controls and hose positions.",
+    "sha256": "288571a8780f873757a012014c4525c4a4c832e6f3bbe8ce337d31f2ec5a1b6d"
+  }
+]
