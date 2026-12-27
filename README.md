@@ -1,8 +1,8 @@
-# RepoReaper • Dirt Town Mods
+# Dirt Town Mod Launcher
 
-[**Download the launcher for Windows**](https://github.com/M0T0FAM93/dirttown-mod-launcher/releases/latest/download/RepoReaper.exe)  ·  [All downloads](https://github.com/M0T0FAM93/dirttown-mod-launcher/releases/latest)
+[**Download the launcher for Windows**](https://github.com/M0T0FAM93/dirttown-mod-launcher/releases/latest/download/DirtTownModLauncher.exe)  ·  [All downloads](https://github.com/M0T0FAM93/dirttown-mod-launcher/releases/latest)
 
-I wanted one place to grab my mods, see what’s on my PC and get back to digging. Run Dirt Town through Steam once, close it, then open RepoReaper.exe. No GitHub account needed.
+I wanted one place to grab my mods, see what’s on my PC and get back to digging. Run Dirt Town through Steam once, close it, then open DirtTownModLauncher.exe. No GitHub account needed.
 
 ![Mod library](art/launcher.png)
 
@@ -33,7 +33,7 @@ I wanted one place to grab my mods, see what’s on my PC and get back to diggin
 - The attachment mod needs [Dirt Town Mod Loader](https://github.com/veilednet/DirtTownModLoader/releases). The launcher offers 4.1.5 on the tested Steam build 27535554. The separate ZIP needs a compatible loader installed first. Removing a mod keeps the shared loader in place.
 - **Installed** scans the selected profile, game mods folder and locally downloaded Workshop content. It shows local copies, including other creators’ mods. Steam handles subscriptions. The launcher leaves Workshop files and author copies alone.
 - **Backups** opens the backup folders. To undo a removal, close the game and move the saved copy into the original mods folder under its original name. Keep just one copy.
-- **Updates** checks my GitHub catalog for launcher-managed mods. You choose when to install. **Settings → Show beta mods** adds unfinished versions when I post them. They can break saves.
+- The launcher checks for new versions when it opens and asks before restarting. **Updates** checks my GitHub catalog for launcher-managed mods. You choose when to install. **Settings → Show beta mods** adds unfinished versions when I post them. They can break saves.
 - Windows x64, .NET Framework 4.8 and Steam. The EXE is unsigned. This is an unofficial launcher.
 
 Thanks to [Dandily for Dans Concretes](https://steamcommunity.com/sharedfiles/filedetails/?id=3856834040) for the inspiration and [veilednet](https://github.com/veilednet/DirtTownModLoader) for the loader. Loader and Dear ImGui licenses are included with the loader.
